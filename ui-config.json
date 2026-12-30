@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "bottomBar": {
+    "horizontalMarginDp": 14,
+    "bottomMarginDp": 8,
+    "heightDp": 68,
+    "horizontalPaddingDp": 6,
+    "verticalPaddingDp": 6,
+    "indicatorInsetDp": 2,
+    "iconSizeDp": 22,
+    "iconLabelGapDp": 3,
+    "animationDurationMs": 320
+  }
+}
